@@ -30,3 +30,5 @@ Les labels de porte (`stage:`) et de type (`type:`) sont documentés dans
 Le workflow CI s'exécute sur chaque pull request et chaque push sur `dev`.
 
 Dernier essai du pipeline : 12/12/2026.
+
+Essai de la retouche 37.4 : 16/12/2026.
